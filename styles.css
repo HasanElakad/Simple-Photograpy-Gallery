@@ -1,0 +1,278 @@
+:root {
+    --font-main: Roboto, sans-serif;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-main);
+    background-color: #BBDCE5;
+}
+
+
+.navbar {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    position: sticky;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    background-color: #ECEEDF;
+    overflow: hidden;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-left: 1rem;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.links a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: 70;
+    display: inline;
+    cursor: pointer;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-right: 1rem;
+}
+
+.icons a {
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.icons a:hover {
+    color: #007BFF;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 0;
+}
+
+.home {
+    border-radius: 12px;
+    height: 500px;
+    margin: 1rem 2rem;
+    background-color: #ECEEDF;
+}
+
+.content {
+    text-align: center;
+    font-size: 1.6rem;
+    display: flex;
+    gap: 1rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 9rem;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 4rem;
+    position: relative;
+}
+
+.button {
+    position: relative;
+    top: -40px;
+    width: 200px;
+    height: 40px;
+    font-size: 130%;
+    border-radius: 12px;
+    background-color: #D9C4B0;
+}
+
+.button:hover {
+    background-color: #C0A890;
+    cursor: pointer;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 2rem;
+}
+
+.featured h2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.card {
+    max-width: 300px;
+    border-radius: 12px;
+    background-color: #ECEEDF;
+    margin: auto;
+    padding: 1em;
+}
+
+.card-thumbnail img {
+    max-width: 100%;
+    object-fit: cover;
+}
+
+
+.card-info {
+    display: none;
+    padding-bottom: .5em;
+}
+
+.card-info h3 {
+    padding: .25em .5em;
+    margin-right: .5em;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+
+
+.card-avatar img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    margin-right: 1em;
+}
+
+.card-owner {
+    line-height: 1.5;
+}
+
+.card-owner h3 {
+    font-weight: 900;
+    font-size: 1rem;
+}
+
+.card:hover .card-info {
+    display: flex;
+    align-items: center;
+}
+
+.card:hover {
+    padding-bottom: 0;
+}
+
+.container {
+    background-color: #D9C4B0;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 100px;
+}
+
+.column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.column a {
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.column a:hover {
+    text-decoration: underline;
+}
+
+.column h4 {
+    margin-bottom: 25px;
+    font-size: 25px;
+    position: relative;
+}
+
+.column form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.column input[type="email"] {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.column button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ECEEDF;
+    color: #333;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.column button:hover {
+    background-color: #C0A890;
+}
+
+.column textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    resize: vertical;
+    min-height: 100px;
+}
+
+@media (max-width: 768px) {
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+
+    .content {
+        margin: 2rem;
+    }
+
+    .row {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .button {
+        width: 100%;
+    }
+}
